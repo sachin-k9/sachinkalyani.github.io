@@ -312,9 +312,21 @@ permalink: /
         </div>
         <div class="news-scroll">
           <div class="news-item">
+            <span class="news-date">October 2026</span>
+            <p class="news-text">
+              Received bursary for 26th Biennial Meeting of the International Society for Developmental Neuroscience
+            </p>
+          </div>
+          <div class="news-item">
+            <span class="news-date">July 2026</span>
+            <p class="news-text">
+              Poster titled "Investigating HyenaDNA for Out-of-Distribution Prediction of Social Communication in Autism Spectrum Disorder" is accepted at 26th Biennial Meeting of the International Society for Developmental Neuroscience
+            </p>
+          </div>
+          <div class="news-item">
             <span class="news-date">Feb 2026</span>
             <p class="news-text">
-              Masters Thesis work <a href="https://academic.oup.com/ib/article-abstract/doi/10.1093/intbio/zyag005/8501291" target="_blank" rel="noopener noreferrer">Delineating the interactions among mutual miRNAs and target genes associated with Parkinson’s disease, endoplasmic reticulum stress and autophagy pathways: a computational analysis</a>got published in Integrative Biology Journal.
+              Masters Thesis work <a href="https://academic.oup.com/ib/article-abstract/doi/10.1093/intbio/zyag005/8501291" target="_blank" rel="noopener noreferrer">Delineating the interactions among mutual miRNAs and target genes associated with Parkinson’s disease, endoplasmic reticulum stress and autophagy pathways: a computational analysis</a> got published in Integrative Biology Journal.
             </p>
           </div>
           <div class="news-item">
