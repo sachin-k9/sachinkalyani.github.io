@@ -320,7 +320,7 @@ permalink: /
           <div class="news-item">
             <span class="news-date">July 2026</span>
             <p class="news-text">
-              Poster titled "Investigating HyenaDNA for Out-of-Distribution Prediction of Social Communication in Autism Spectrum Disorder" is accepted at 26th Biennial Meeting of the International Society for Developmental Neuroscience
+              Poster titled "Investigating HyenaDNA for Out-of-Distribution Prediction of Social Communication in Autism Spectrum Disorder" is accepted at <a href="https://www.isdnsociety.org/" target="_blank" rel="noopener noreferrer"> 26th Biennial Meeting of the International Society for Developmental Neuroscience</a>
             </p>
           </div>
           <div class="news-item">
