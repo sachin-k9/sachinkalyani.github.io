@@ -314,7 +314,7 @@ permalink: /
           <div class="news-item">
             <span class="news-date">October 2026</span>
             <p class="news-text">
-              Received bursary for 26th Biennial Meeting of the International Society for Developmental Neuroscience
+              Selected for bursary award for 26th Biennial Meeting of the International Society for Developmental Neuroscience
             </p>
           </div>
           <div class="news-item">
