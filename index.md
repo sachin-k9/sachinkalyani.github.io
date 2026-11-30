@@ -305,6 +305,21 @@ permalink: /
         </div>
       </div>
 
+      <!-- CV -->
+      <div class="card cv-card">
+        <div class="card-header header-violet">
+          <i class="fas fa-file-pdf"></i> CV
+        </div>
+        <div class="location-item">
+          <i class="fas fa-file-alt"></i>
+          <div>
+            <a href="/assets/pdfs/cv.pdf" target=_blank rel="noopener noreferrer">CV</a>
+          </div>
+         </div> 
+      </div>
+
+
+
       <!-- News Card -->
       <div class="card news-card">
         <div class="card-header header-cyan">
