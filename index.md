@@ -308,7 +308,7 @@ permalink: /
       <!-- CV -->
       <div class="card cv-card">
         <div class="card-header header-violet">
-          <i class="fas fa-file-pdf"></i> CV
+          <i class="fas fa-file-pdf"></i> Curriculum Vitae
         </div>
         <div class="location-item">
           <i class="fas fa-file-alt"></i>
